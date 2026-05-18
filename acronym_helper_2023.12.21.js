@@ -642,8 +642,8 @@ function is_upper_case(document_word) {
     var last_letter = document_word.charAt(string_length - 1);
 
     if (last_letter == "s") {
-        var no_s_word = document_word.slice(0, length - 1);
-        var no_s_upper = upper_word.slice(0, length - 1);
+        var no_s_word = document_word.slice(0, string_length - 1);
+        var no_s_upper = upper_word.slice(0, string_length - 1);
 
         if (no_s_word == no_s_upper) {
             return (true);
